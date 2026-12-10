@@ -1,0 +1,7 @@
+id = "zed-godot-graph-story"
+name = "EdsgarRowling"
+version = "0.1.0"
+schema_version = 1
+authors = ["Rohan rohan.nair.nz@gmail.com"
+description = "An extnsion that lets you write Node based stories and hopefully integrates into godot"
+repository = "https://github.com/rrnair-98/zed-graph-story-ext"
